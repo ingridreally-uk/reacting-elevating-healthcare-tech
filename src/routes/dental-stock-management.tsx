@@ -17,9 +17,9 @@ const PAGE_DESCRIPTION =
   "Keep dental stock, expiry and low-stock risk in one shared operational view. Spend less time managing stock, make better purchasing decisions and see what needs attention across the practice.";
 
 const STOCK_MATCHES = {
-  desktop: "/product-screens/mkt-stock-matches.webp",
+  desktop: "/product-screens/mkt-stock-matches-card.webp",
   mobile: "/product-screens/mkt-stock-matches-mobile.webp",
-  desktopAspect: "892 / 860",
+  desktopAspect: "839 / 580",
   mobileAspect: "860 / 448",
 } as const;
 
@@ -31,10 +31,10 @@ const OWNER_OVERVIEW = {
 } as const;
 
 const PURCHASING_RESPONSES = {
-  desktop: "/product-screens/mkt-purchasing-responses.webp",
-  mobile: "/product-screens/mkt-purchasing-responses.webp",
-  desktopAspect: "1636 / 790",
-  mobileAspect: "1636 / 790",
+  desktop: "/product-story/art-compare-rows.png",
+  mobile: "/product-story/art-compare-prices.png",
+  desktopAspect: "1248 / 384",
+  mobileAspect: "628 / 392",
 } as const;
 
 type Stage = {
@@ -153,7 +153,7 @@ function DentalStockManagementPage() {
                 <div className="hidden lg:block">
                   <MediaViewer
                     imageSrc={STOCK_MATCHES.desktop}
-                    alt="Dental Assist Add items panel showing stock matches for gloves, with quantities, order status and similar variants"
+                    alt="Dental Assist stock matches for gloves, showing items already in orders, stock above minimum and low stock"
                     objectFit="contain"
                     aspectRatio={STOCK_MATCHES.desktopAspect}
                     priority
@@ -336,7 +336,7 @@ function DentalStockManagementPage() {
         className="border-b border-border/40 bg-[#F1F5F9]"
       >
         <div className={cn(layout.shell, "pb-7 pt-7 md:pb-5 lg:pb-6 lg:pt-8")}>
-          <div className="grid grid-cols-1 gap-y-5 [grid-template-areas:'intro'_'compare'_'proof'_'rest'] lg:gap-y-5 lg:[grid-template-areas:'intro'_'proof'_'compare'_'rest']">
+          <div className="grid grid-cols-1 gap-y-5 [grid-template-areas:'intro'_'compare'_'proof'_'rest'] lg:gap-y-5 lg:[grid-template-areas:'intro'_'compare'_'proof'_'rest']">
             <div className="[grid-area:intro] mx-auto w-full max-w-2xl text-left lg:text-center">
               <p className={layout.eyebrow}>Beyond the count</p>
               <h2 id="purchasing-heading" className={cn("mt-2.5", layout.h2)}>
@@ -360,19 +360,19 @@ function DentalStockManagementPage() {
 
             <div className="[grid-area:proof] mx-auto w-full max-w-[1000px] overflow-hidden">
               <ProductFrame label="Purchasing" className="w-full">
-                <div className="lg:hidden">
+                <div className="md:hidden">
                   <MediaViewer
                     imageSrc={PURCHASING_RESPONSES.mobile}
-                    alt="Dental Assist purchasing responses before selection — supplier prices and no items selected"
+                    alt="Purchasing comparison — Reacting Dental Supplies and Kent Express prices, with the selected quote on each row"
                     objectFit="contain"
                     aspectRatio={PURCHASING_RESPONSES.mobileAspect}
                     priority
                   />
                 </div>
-                <div className="hidden lg:block">
+                <div className="hidden md:block">
                   <MediaViewer
                     imageSrc={PURCHASING_RESPONSES.desktop}
-                    alt="Dental Assist purchasing responses before selection — supplier prices and no items selected"
+                    alt="Purchasing comparison — product rows, Reacting Dental Supplies and Kent Express prices, selected quotes and savings"
                     objectFit="contain"
                     aspectRatio={PURCHASING_RESPONSES.desktopAspect}
                     priority

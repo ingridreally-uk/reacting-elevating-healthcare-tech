@@ -23,8 +23,8 @@ const SUPPLIER_RECORD = {
 } as const;
 
 const SUPPLIER_DIRECTORY = {
-  src: "/product-screens/mkt-suppliers-current.webp",
-  aspect: "1620 / 800",
+  src: "/product-screens/mkt-suppliers-directory.webp",
+  aspect: "1620 / 513",
   alt: "Dental Assist Suppliers directory — supplier names, contacts, email and Active status",
 } as const;
 

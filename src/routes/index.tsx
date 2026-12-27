@@ -83,7 +83,7 @@ export const Route = createFileRoute("/")({
               ],
               offers: {
                 "@type": "Offer",
-                price: "59",
+                price: "99",
                 priceCurrency: "GBP",
                 category: "subscription",
                 url: "https://app.reacting.io/signup",

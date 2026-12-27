@@ -1743,7 +1743,7 @@ Pricing
 Simple.
 ________________________________________
 14-day trial.
-£59.
+£99.
 What's included.
 Support.
 Done.
@@ -4507,7 +4507,7 @@ Never defend price.
 Increase value.
 ________________________________________
 Don't explain
-£59.
+£99.
 ________________________________________
 Explain
 What disappears.
@@ -4518,7 +4518,7 @@ Better visibility.
 Connected purchasing.
 ________________________________________
 Now
-£59 becomes obvious.
+£99 becomes obvious.
 ________________________________________
 The owner
 Owners buy

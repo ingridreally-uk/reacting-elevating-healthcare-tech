@@ -54,7 +54,7 @@ export function PricingCard() {
               </div>
               <div className="mt-4 flex flex-wrap items-end gap-x-2.5 gap-y-1">
                 <span className="text-[56px] font-semibold leading-none tracking-[-0.05em] text-foreground sm:text-[60px]">
-                  £59
+                  £99
                 </span>
                 <span className="mb-1.5 text-[14px] leading-snug text-muted-foreground">
                   per practice
